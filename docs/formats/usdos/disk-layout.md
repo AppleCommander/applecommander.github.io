@@ -1,8 +1,8 @@
 # Disk Layout
 
-Disks are 16-sector and 35-40 tracks, based on the bitmap layout. The use a DOS sector order.
+Disks are 16-sector and 35-40 tracks, based on the bitmap layout. Disks use a DOS sector order.
 
-* Boot: Track 0, sectors 0 and 1. Tries to load `COMMAND.COM`.
+* Boot: Track 0, sectors 0 and 1. Tries to load `COMMAND.COM`. (Note that there are two boot sectors: `FORMAT` places a non-bootable boot sector, `SYS` writes one that looks for `COMMAND.COM`.)
 * Directory: Begins at Track 0, sector 14 and descends (likely to sector 2).
   Each directory entry is 20 bytes and wraps into the next sector, similar to Apple Pascal.
   The directory supports ~166 file entries.
@@ -17,7 +17,7 @@ Each directory entry is 20 bytes:
 | Offset | Length (bytes) | Notes |
 | ---: | ---: | :--- |
 | 0 | 8 | Name, low ASCII, space-padded. If the first byte is `$00` the file is deleted. |
-| 8 | 3 | Extension, low ASCII; if offset +8 is `$DC` (`\\`), this is a directory and offset +9 is directory number. |
+| 8 | 3 | Extension, low ASCII; if offset +8 is `$DC` (`\`), this is a directory and offset +9 is directory number. |
 | 11 | 2 | Length, little-endian |
 | 13 | 2 | Date. Format is `dddddmmm` `myyyyyyy`; year = +1977; day and month are zero based. |
 | 15 | 1 | Directory number; 0 is root directory. |
@@ -36,7 +36,8 @@ Each directory entry is 20 bytes:
 ## File track/sector index
 
 The file's track/sector map separates the tracks and sectors. The full range is a
-bit of a guess. Full usage allows 170 tracks but 172 sectors.
+bit of a guess. Full usage allows 170 tracks but 172 sectors. It is unknown if there 
+is an extension to go beyond ~170 sectors.
 
 | Offset | Length | Notes |
 | :--- | :--- | :--- |

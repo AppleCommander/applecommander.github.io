@@ -1,6 +1,7 @@
 # Internal Commands
 
 The `COMMAND.COM` interpreter has a number of internal commands. These are documented in a `HELP.BAT` file that is written in Bulgarian.
+(Note that a translated version can be installed by AppleCommander when a disk is formatted; the source is currently stored [here](https://github.com/AppleCommander/AppleCommander/blob/main/lib/ac-api/src/main/resources/files/HELP.BAT).)
 
 | Command | Syntax | Description |
 |---|---|---|

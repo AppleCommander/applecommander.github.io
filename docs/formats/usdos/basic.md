@@ -1,8 +1,9 @@
 # US-DOS `BASIC.COM`
 
-`BASIC.COM` apears to be a command-interpreter for Applesoft. It appears to be rather complete and many of the components mirror what was avaliable in DOS. This is an attempt to capture the capabilities.
+`BASIC.COM` is a command-interpreter for Applesoft. It appears to be rather complete and many of the components mirror what was avaliable in DOS. This is an attempt to capture the capabilities.
 
 Common parameters:
+
 * `dname` is a directory name.
 * `fname` is a fully-qualified file name (including extension).
 * `address` is an address which can be specified similar to DOS `A768` for decimal or `A$300` for hexidecimal.
@@ -41,3 +42,5 @@ Common parameters:
 | `TYPE` fname | Display the contents of text file on screen. Assumes the `.TXT` extension. |
 | `APPEND` fname | Opens sequential text file and prepares to write at the end of the file. |
 | `EXEC` fname | Runs commands stored in text file. Assumes `.TXT` file extension. |
+
+* This was similar enough, that the verbiage for a number of commands was actually taken from a DOS cheat-sheet!

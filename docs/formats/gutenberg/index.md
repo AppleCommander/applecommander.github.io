@@ -1,6 +1,6 @@
 # The Gutenberg
 
-"The Gutenberg", "Gutenberg Jr", and "Gutenberg Sr" is a wordprocessing system by Gutenberg Software Limited. It is a graphical word processor environment. Not too much is known about the format, but it was documented by David Schmidt (who also wrote the initial capability for AppleCommander).
+"The Gutenberg", "Gutenberg Jr", and "Gutenberg Sr" is a wordprocessing system by Gutenberg Software Limited. It is a graphical word processor environment. Not too much is known about the format, but it was partially documented by David Schmidt (who also wrote the initial capability for AppleCommander).
 
 ## "The Gutenberg" & DIVERSI-DOS
 
