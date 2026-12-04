@@ -45,8 +45,45 @@ non-visual differences.
 | ShrinkIt | Read-only[^1] | Read-only[^2] |
 | Zip | N/A | Read/Write/Create |
 
+### File content types
+
+> Pay attention to the footnotes. AppleCommanderFX tends to have more capabilities.
+
+| Description | AppleCommander | AppleCommanderFX |
+| :--- | :---: | :---: |
+| AppleSoft | Yes[^6] | Yes[^7] |
+| AppleSoft Variable File | No | Yes |
+| AppleWorks DB | Yes | No |
+| AppleWorks SS | Yes | No |
+| AppleWorks WP | Yes | Yes[^8] |
+| AppleWorks GS WP | Yes | Yes[^8] |
+| Business BASIC | Yes | Yes[^7] |
+| Disassembly | Yes | Yes[^9] |
+| DHR | Yes | No |
+| Formatted Assembly | Yes | No |
+| Gutenberg WP | Yes | No |
+| Hex | Yes | Yes |
+| HGR | Yes | No |
+| Integer BASIC | Yes | No |
+| MBASIC | Yes | No |
+| Pascal CODE | Yes | No |
+| Pascal TEXT | Yes | Yes |
+| QuickDraw2 Icon | Yes | No |
+| Resource Forks | No | Yes[^10] |
+| Shape Table | Yes | No |
+| SHR | Yes | No |
+| Teach | No | Yes |
+| Text File | Yes | Yes |
+| WordPerfect | No | Yes[^8] |
+
+
 [^1]: The archive will be automatically extracted into a ProDOS disk.
 [^2]: The archive will be handled in it's native format.
 [^3]: When format is called out, this implies the the disk is bootable as well.
 [^4]: The "legacy" implementations work through a _shim_ that maps the old APIs into the new APIs.
 [^5]: If the archive contains a ShrinkIt archive, it will be extracted into a ProDOS disk.
+[^6]: AppleSoft is colorized.
+[^7]: All BASIC languages show `GOTO` and `GOSUB` line numbers as links to the target line number. They also have a "pretty print" option.
+[^8]: All word processors display with an attempt at visual characteristics, allow controls to be toggled on/off (spaces, paragraph breaks, page breaks, etc); copy/paste can carry formatting into a word processor, if supported, otherwise plain text; and can export to PDF or HTML.
+[^9]: Disassembly allows switching into a code mode where the disassembler tries to distinguish code from data; it also can hilight and annotate MLI calls.
+[^10]: Resource forks are browsable, but only in the translated file stores. (ShrinkIt, for instance.)

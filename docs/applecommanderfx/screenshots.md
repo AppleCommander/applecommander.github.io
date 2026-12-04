@@ -22,3 +22,10 @@ Create image wizard:
 
 ![create image wizard summary](images/create-image-wizard.png)
 
+File viewing:
+
+![word processor view](images/word-processor.png)
+
+Resource fork:
+
+![resource fork](images/resource-fork.png)
